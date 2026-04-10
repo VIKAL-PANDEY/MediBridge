@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Home",
+    "doctors": "Find Doctors",
+    "dashboard": "Dashboard",
+    "records": "Health Records",
+    "ai_checker": "AI Symptom Checker",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "profile": "Profile"
+  },
+  "landing": {
+    "hero_title": "Healthcare, Reimagined for Everyone",
+    "hero_subtitle": "Connect with top doctors, get AI-powered health insights, and manage your health records — all in one secure platform.",
+    "cta_book": "Book Appointment",
+    "cta_symptom": "Check Symptoms",
+    "feature_ai": "AI Symptom Checker",
+    "feature_ai_desc": "Describe your symptoms and get instant AI analysis with risk levels and doctor recommendations.",
+    "feature_book": "Easy Booking",
+    "feature_book_desc": "Find the right specialist and book appointment slots in minutes.",
+    "feature_records": "Health Records",
+    "feature_records_desc": "Upload, store, and share your medical records securely.",
+    "feature_video": "Video Consultation",
+    "feature_video_desc": "Consult with top doctors from the comfort of your home."
+  },
+  "auth": {
+    "login_title": "Welcome back",
+    "login_sub": "Sign in to your MediBridge account",
+    "register_title": "Create Account",
+    "register_sub": "Join MediBridge and take control of your health",
+    "email": "Email Address",
+    "password": "Password",
+    "name": "Full Name",
+    "confirm_password": "Confirm Password",
+    "role": "I am a",
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "login_btn": "Sign In",
+    "register_btn": "Create Account",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "forgot_password": "Forgot password?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "upcoming": "Upcoming Appointments",
+    "health_score": "Health Score",
+    "records": "Recent Records",
+    "overview": "Overview",
+    "appointments": "Appointments",
+    "settings": "Settings"
+  },
+  "appointment": {
+    "book": "Book Appointment",
+    "select_slot": "Select Time Slot",
+    "symptoms": "Describe your symptoms",
+    "status": "Status",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "confirm": "Confirm Appointment",
+    "cancel": "Cancel",
+    "accept": "Accept",
+    "reject": "Reject",
+    "complete": "Mark as Completed"
+  },
+  "ai": {
+    "title": "AI Symptom Checker",
+    "subtitle": "Describe your symptoms and get an instant health analysis",
+    "input_placeholder": "e.g., fever, headache, body ache for 2 days",
+    "analyze_btn": "Analyze Symptoms",
+    "listening": "Listening...",
+    "results": "Analysis Results",
+    "conditions": "Possible Conditions",
+    "risk": "Risk Level",
+    "specialist": "Recommended Specialist",
+    "disclaimer": "This is not a medical diagnosis"
+  },
+  "records": {
+    "title": "Health Records",
+    "upload": "Upload Record",
+    "no_records": "No records found",
+    "timeline": "Timeline",
+    "category": "Category",
+    "upload_btn": "Upload File"
+  },
+  "emergency": {
+    "title": "Emergency",
+    "btn": "EMERGENCY",
+    "hospitals": "Nearby Hospitals",
+    "call_ambulance": "Call Ambulance",
+    "share_location": "Share Location"
+  }
+}
